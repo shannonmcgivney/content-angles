@@ -32,6 +32,14 @@ Every piece has: **Hook** (first line / first 3 seconds) → **Body** (three bea
 | **Prescription** | The pain | Its root cause | One concrete thing to do about it |
 | **Origin** | Where you (or your business) were stuck | What was tried | What changed, and the lesson |
 
+**Origin for a product launch:** use it when the piece introduces something you built, like a course, a tool or an app.
+- **Stuck:** name the tools or habits the audience already uses, and what they cost in money or mess.
+- **Tried:** say what you wanted, as two concrete questions the old setup couldn't answer. For example: "Who's on tomorrow's call?" or "Did that student finish module 2?" Don't list features.
+- **Changed:** "so we built it", then show the thing working on screen while you say why it's easier.
+- Say the product's name last, in its own short line, just before the CTA.
+
+Keep the questions and the cost real: only claims you can back up.
+
 Teach the *why* freely; it builds trust. The full *how* can live behind the offer, but every post should still leave the reader with something they can use.
 
 ## 2b. The belief thread (stories across four life areas)

@@ -16,7 +16,7 @@ Use this link, not GitHub's green Code button, which zips the whole repo instead
 | **Reframe** | A limiting belief → what feeds it → the truer frame |
 | **Problem** | The problem, named precisely → the real cause → the cost of doing nothing |
 | **Prescription** | The pain → its root cause → one concrete fix |
-| **Origin** | Where you were stuck → what you tried → what changed |
+| **Origin** | Where you were stuck → what you tried → what changed. A product-launch version names the tools people pay for, asks two questions they can't answer, shows the new thing working and says its name last |
 
 Every piece gets a hook, three beats and one call to action. The skill never makes up client stories, quotes or numbers. If an angle needs a real example, it asks you or leaves a marked placeholder.
 
