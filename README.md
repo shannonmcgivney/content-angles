@@ -4,6 +4,8 @@ Never start a post from a blank page again. This skill gives Claude seven reusab
 
 **[⬇️ Download content-angles.zip](https://github.com/shannonmcgivney/content-angles/releases/latest/download/content-angles.zip)**
 
+Use this link, not GitHub's green Code button, which zips the whole repo instead of just the skill.
+
 ## The seven angles
 
 | Angle | The shape |
